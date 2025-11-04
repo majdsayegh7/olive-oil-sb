@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace olive_oil_sb.Pipelines
 {
     internal class Pipeline
-    {
+    {// jaafar 
         public Pipeline() { }
         public string name { get; set; }
         public string type { get; set; }
